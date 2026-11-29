@@ -163,6 +163,17 @@ def show_header(kicker, title, subtitle):
 
 # Apply a dark black-and-green theme only on the Packaging Advisor page.
 # Other pages retain the original green-and-white design.
+
+page = st.sidebar.radio(
+    "Navigation",
+    [
+        "Home",
+        "Packaging Advisor",
+        "Material Comparison",
+        "About Project"
+    ]
+)
+
 if page == "Packaging Advisor":
     st.markdown("""
     <style>
