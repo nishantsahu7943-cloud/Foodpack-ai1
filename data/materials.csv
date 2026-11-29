@@ -1,0 +1,11 @@
+material,moisture_barrier,oxygen_barrier,light_barrier,thermal_suitability,affordability,sustainability,durability,notes
+Paper,2,2,2,3,9,9,7,Suitable mainly for dry foods; barrier coatings may be needed
+Paperboard,3,3,3,4,8,8,7,Useful for cartons and boxes; performance depends on coatings
+PET Plastic,7,7,8,7,8,4,7,Common packaging polymer; select food-contact grade
+PE Plastic,9,6,5,8,9,3,6,Good moisture barrier; verify exact grade and application
+Glass,10,9,10,9,4,8,9,Strong barrier; heavy and breakable
+Metal Can,10,10,10,10,6,7,9,Strong barrier for suitable processed foods; lining compatibility matters
+Bio-based Film,5,5,5,5,5,9,6,Properties vary substantially by polymer and humidity
+Molded Fiber,3,2,2,3,7,9,7,Protective trays; moisture resistance depends on treatment
+Aseptic Carton,9,9,8,9,6,7,8,Requires compatible validated aseptic processing
+Foil Laminate,10,10,10,8,6,4,7,High barrier; multilayer recycling can be challenging
