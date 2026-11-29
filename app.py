@@ -160,6 +160,115 @@ def show_header(kicker, title, subtitle):
         unsafe_allow_html=True
     )
 
+
+# Apply a dark black-and-green theme only on the Packaging Advisor page.
+# Other pages retain the original green-and-white design.
+if page == "Packaging Advisor":
+    st.markdown("""
+    <style>
+    .stApp {
+        background: #0B120E !important;
+        color: #EAF5EE !important;
+    }
+    [data-testid="stMain"] {
+        background: #0B120E !important;
+    }
+    [data-testid="stMain"] .block-container {
+        background: transparent !important;
+    }
+    [data-testid="stMain"] h1,
+    [data-testid="stMain"] h2,
+    [data-testid="stMain"] h3,
+    [data-testid="stMain"] h4,
+    [data-testid="stMain"] p,
+    [data-testid="stMain"] label,
+    [data-testid="stMain"] span,
+    [data-testid="stMain"] li {
+        color: #EAF5EE;
+    }
+    [data-testid="stMain"] .section-label {
+        color: #65D995 !important;
+    }
+    [data-testid="stMain"] [data-testid="stForm"] {
+        background: #111F17 !important;
+        border: 1px solid #254B35 !important;
+        border-radius: 18px !important;
+        padding: 22px !important;
+    }
+    [data-testid="stMain"] [data-testid="stWidgetLabel"] p {
+        color: #DCEFE2 !important;
+    }
+    [data-testid="stMain"] [data-baseweb="select"] > div {
+        background: #1A2B20 !important;
+        border-color: #376447 !important;
+        color: #F1FFF5 !important;
+    }
+    [data-testid="stMain"] [data-baseweb="select"] input,
+    [data-testid="stMain"] [data-baseweb="select"] div,
+    [data-testid="stMain"] [data-baseweb="select"] span {
+        color: #F1FFF5 !important;
+    }
+    [data-testid="stMain"] [data-testid="stSlider"] [role="slider"] {
+        background: #43C878 !important;
+        border-color: #43C878 !important;
+    }
+    [data-testid="stMain"] [data-testid="stSlider"] [data-testid="stTickBar"] {
+        background: #376447 !important;
+    }
+    [data-testid="stMain"] [data-testid="stMetric"] {
+        background: #14251B !important;
+        border: 1px solid #2B563B !important;
+        border-radius: 14px !important;
+    }
+    [data-testid="stMain"] [data-testid="stMetricLabel"],
+    [data-testid="stMain"] [data-testid="stMetricValue"],
+    [data-testid="stMain"] [data-testid="stMetricDelta"] {
+        color: #EAF5EE !important;
+    }
+    [data-testid="stMain"] .result-hero {
+        background: linear-gradient(120deg, #13291C, #1B3B28) !important;
+        border: 1px solid #34764B !important;
+        color: #F0FFF4 !important;
+    }
+    [data-testid="stMain"] .result-hero h2 {
+        color: #72E39C !important;
+    }
+    [data-testid="stMain"] .result-hero p {
+        color: #D2EBDD !important;
+    }
+    [data-testid="stMain"] div.stButton > button[kind="primary"],
+    [data-testid="stMain"] button[kind="primary"] {
+        background: #27A85F !important;
+        color: #FFFFFF !important;
+        border: 1px solid #43D47D !important;
+        border-radius: 11px !important;
+        font-weight: 800 !important;
+    }
+    [data-testid="stMain"] div.stButton > button[kind="primary"]:hover,
+    [data-testid="stMain"] button[kind="primary"]:hover {
+        background: #188348 !important;
+        color: #FFFFFF !important;
+    }
+    [data-testid="stMain"] [data-testid="stDataFrame"],
+    [data-testid="stMain"] [data-testid="stTable"] {
+        background: #14251B !important;
+        border: 1px solid #2B563B !important;
+        border-radius: 12px !important;
+    }
+    [data-testid="stMain"] [data-testid="stAlert"] {
+        background: #1A2B20 !important;
+        border: 1px solid #416B4E !important;
+        color: #EAF5EE !important;
+    }
+    [data-testid="stMain"] hr {
+        border-color: #294A35 !important;
+    }
+    [data-testid="stMain"] .small-note {
+        color: #A8C8B3 !important;
+    }
+    </style>
+    """, unsafe_allow_html=True)
+
 # Sidebar navigation
 with st.sidebar:
     st.markdown("## 📦 FoodPack AI")
